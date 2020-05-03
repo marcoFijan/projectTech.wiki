@@ -1,5 +1,6 @@
 Hier vindt u een overzicht met de verschillende gebruikersacties die mensen uitvoeren op datingsites
 
+### Reguliere gebruikers
 * Registreren
 * Inloggen
 * Accounts koppelen (Google, Facebook, Twitter, etc)
