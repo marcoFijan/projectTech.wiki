@@ -18,4 +18,4 @@ Hier vindt u een overzicht met items waar de gebruiker naar opzoek is wanneer ze
 * ‘Koppelaar’ (vergelijken van profielen)
 
 
-_Volgend deel:_ _[Benchmark Analyse: User Intentions](https://github.com/marcoFijan/projectTech/wiki/Benchmark-Analyse:-User-Intentions)_
+_Volgend hoofdstuk:_ _[Benchmark Analyse: User Intentions](https://github.com/marcoFijan/projectTech/wiki/Benchmark-Analyse:-User-Intentions)_
