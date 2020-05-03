@@ -16,3 +16,8 @@ Voor mijn onderzoek heb ik voor de volgende websites een account aangemaakt en b
 * [Benchmark Analyse: User Actions](https://github.com/marcoFijan/projectTech/wiki/Benchmark-Analyse:-User-Actions)
 * [Benchmark Analyse: User Interactions](https://github.com/marcoFijan/projectTech/wiki/Benchmark-Analyse:-User-Interactions)
 
+***
+
+
+***
+
