@@ -1,4 +1,4 @@
-## Style Guide overzicht
+# Style Guide overzicht
 [![Afbeelding Style Guide](https://i.postimg.cc/7brJS626/VID-OBA-Stijlpagina-4x-100.jpg)](https://postimg.cc/LgvspmvK)
 
 ## Logo
