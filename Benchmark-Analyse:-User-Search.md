@@ -16,3 +16,6 @@ Hier vindt u een overzicht met items waar de gebruiker naar opzoek is wanneer ze
 * Moderators
 * Data science expert
 * ‘Koppelaar’ (vergelijken van profielen)
+
+### Volgend deel:
+[Benchmark Analyse: User Search](https://github.com/marcoFijan/projectTech/wiki/Benchmark-Analyse:-User-Search)
