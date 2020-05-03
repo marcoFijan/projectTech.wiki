@@ -1,11 +1,11 @@
-## Wiki
+### Wiki
 
 [Home](https://github.com/marcoFijan/projectTech/wiki)
 
-## Git
+### Git
 [Git Cheatsheet](https://github.com/marcoFijan/projectTech/wiki/Git-Cheatsheet)
 
-## Onderzoek
+### Onderzoek
 
 [Benchmark Analyse: Introduction](https://github.com/marcoFijan/projectTech/wiki/Benchmark-Analyse:-Introduction)
 [Benchmark Analyse: User Intentions](https://github.com/marcoFijan/projectTech/wiki/Benchmark-Analyse:-User-Intentions)
