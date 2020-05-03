@@ -20,7 +20,7 @@ datingswebsites gebruiken
 * Verifiëren van gebruikers door unieke foto’s of accounts te koppelen
 * Interesses van personen overzichtelijk inzien om eventueel te koppelen
 
-_Volgend deel:_ _[Benchmark Analyse: User Actions](https://github.com/marcoFijan/projectTech/wiki/Benchmark-Analyse:-User-Actions)_
+_Volgend hoofdstuk:_ _[Benchmark Analyse: User Actions](https://github.com/marcoFijan/projectTech/wiki/Benchmark-Analyse:-User-Actions)_
 
 
 
