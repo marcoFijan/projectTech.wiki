@@ -6,6 +6,8 @@ datingswebsites gebruiken
 * Een ‘casual encounter’; Alleen op zoek naar seks
 * Een date; Seks met mogelijkheid op meer
 * Friend with benefits
+* Een tweede 'partner'; Vreemdgaan
+* Online fun; foto's en video's uitwisselen
 * Voor de plezier met vrienden en/of vriendinnen leuke jongens of meisjes bekijken zonder motivatie om daadwerkelijk op een date te gaan
 
 ### Marketing en moderators
