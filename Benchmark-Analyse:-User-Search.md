@@ -17,5 +17,5 @@ Hier vindt u een overzicht met items waar de gebruiker naar opzoek is wanneer ze
 * Data science expert
 * ‘Koppelaar’ (vergelijken van profielen)
 
-### Volgend deel:
+Volgend deel:
 [Benchmark Analyse: User Intentions](https://github.com/marcoFijan/projectTech/wiki/Benchmark-Analyse:-User-Intentions)
