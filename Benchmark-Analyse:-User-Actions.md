@@ -28,3 +28,5 @@ Hier vindt u een overzicht met de verschillende gebruikersacties die mensen uitv
 	* Zoeken op locatie
 	* Zoeken op basis van interesses en hobby’s
 - Matches bekijken
+
+_Volgend hoofdstuk_ _[Benchmark Analyse: User Interactions](https://github.com/marcoFijan/projectTech/wiki/Benchmark-Analyse:-User-Interactions)_
