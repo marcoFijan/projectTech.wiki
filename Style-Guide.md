@@ -1,8 +1,8 @@
 # Style Guide overzicht
-[![Afbeelding Style Guide](https://i.postimg.cc/7brJS626/VID-OBA-Stijlpagina-4x-100.jpg)](https://postimg.cc/LgvspmvK)
+[![Afbeelding Style Guide](https://i.postimg.cc/dVjQ87YP/style-tile2-kopie.jpg)](https://postimg.cc/dhDKFV34)
 
 ## Logo
-[![Afbeelding Logo](https://i.postimg.cc/gJZgpg36/Artboard-18-4x-100.jpg)](https://postimg.cc/CBwGHHPF)
+[![Afbeelding Logo](https://i.postimg.cc/W4sLjSCx/fghj.jpg)](https://postimg.cc/k2YhvNny)
 
 ## Basis kleuren
 [![Afbeelding Basis kleuren](https://i.postimg.cc/RF2KS9vM/Artboard-19-4x-100.jpg)](https://postimg.cc/S27JdBX5)
@@ -20,8 +20,8 @@
 [![Afbeelding van verschillende interface elementen](https://i.postimg.cc/Xv4kyVMx/Artboard-23-4x-100.jpg)](https://postimg.cc/gxtZCb26)
 
 ## Voorbeeld startscherm (voor het inloggen)
-[![Voorbeeld startscherm 1](https://i.postimg.cc/Hx2W31Lp/Artboard-18-copy-4x-100.jpg)](https://postimg.cc/vg4dHj9j)
+[![Voorbeeld startscherm 1](https://i.postimg.cc/xd67QQKb/ghj.jpg)](https://postimg.cc/PL8KbBVt)
 
 ## Voorbeeld startscherm (na het inloggen)
-[![Voorbeeld startscherm 2](https://i.postimg.cc/W1C7pQTb/Artboard-18-copy-2-4x-100.jpg)](https://postimg.cc/xXGmtpXW)
+[![Voorbeeld startscherm 2](https://i.postimg.cc/MpD30w3r/hjk.jpg)](https://postimg.cc/bZZR87hQ)
 
