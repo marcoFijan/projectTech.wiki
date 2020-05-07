@@ -1,7 +1,5 @@
-## Wiki
+## Wiki & Git
 * [Home](https://github.com/marcoFijan/projectTech/wiki)
-
-## Git
 * [Git Cheatsheet](https://github.com/marcoFijan/projectTech/wiki/Git-Cheatsheet)
 
 ## Project Tech
@@ -10,5 +8,9 @@
 * [Style Guide](https://github.com/marcoFijan/projectTech/wiki/Style-Guide)
 
 ## Frontend
+* _placeholder_
+* _placeholder_
 
 ## Backend
+* _placeholder_
+* _placeholder_
