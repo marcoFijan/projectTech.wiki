@@ -1,6 +1,7 @@
-## Wiki & Git
+## General
 * [Home](https://github.com/marcoFijan/projectTech/wiki)
 * [Git Cheatsheet](https://github.com/marcoFijan/projectTech/wiki/Git-Cheatsheet)
+* [Javascript Bootcamp](https://github.com/marcoFijan/JSBootcamp)
 
 ## Project Tech
 ### Onderzoek
