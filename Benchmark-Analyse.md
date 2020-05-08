@@ -7,8 +7,6 @@ Voor mijn onderzoek heb ik voor de volgende websites een account aangemaakt en b
 * parship.nl
 * lexa.com
 * once.com
-* planetromeo.com
-* gay.nl
 * badoo.com
 
 ***
