@@ -1,13 +1,18 @@
 # Introduction
 Om een goed beeld te krijgen wat er allemaal bij komt kijken bij een datingsite, ben ik op onderzoek uit geweest. Aan de hand van een benchmark analyse heb ik een goed beeld gekregen welke functies noodzakelijk zijn in een datingsite. Deze betreffende functies heb ik opgesplitst in: User Intentions, User Search, User Actions en User Interactions. 
 Voor mijn onderzoek heb ik voor de volgende websites een account aangemaakt en bestudeerd:
-* pepper.com
-* tinder.com
-* e-matchings.com
-* parship.nl
-* lexa.com
-* once.com
-* badoo.com
+
+Voornamelijk gefocust op eenmalige dates
+* Tinder (z.d.). Tinder. Geraadpleegd op 1 mei 2020, van https://tinder.com
+* ROMEO (z.d.). Geraadpleegd op 1 mei 2020, van https://www.planetromeo.com
+
+Voornamelijk gefocust op relaties
+* Pepper (z.d.). Datingsite Pepper. Geraadpleegd op 1 mei 2020, van https://www.pepper.nl/
+* E-Matching (z.d.). Geraadpleegd op 1 mei 2020, van https://www.e-matching.nl/
+* Parship (z.d.). Vind de liefde van je leven. Geraadpleegd op 1 mei 2020, van https://www.parship.nl/
+* Lexa (z.d.). Geraadpleegd op 29 april 2020, van https://www.lexa.nl/
+* Once (z.d.). Geraadpleegd op 29 april 2020, van https://getonce.com/nl
+* Badoo.(z.d.). Geraadpleegd op 1 mei 2020, van https://badoo.com
 
 ***
 # User Intentions 
