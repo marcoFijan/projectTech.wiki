@@ -45,3 +45,7 @@ Hieronder vindt u de commands van Node.js die ik handig vond, of veel heb moeten
 | ---------------------- |-----------------------------------|
 | npd run test | Voer de test script uit die opgeslagen staat in de package.json|
 |npd install _module_|Instaleer een module|
+|"_commandName_": "command"| Dit kun je in het blokje 'scripts' stoppen in je package.json zodat gebruikers bijvoorbeeld makkelijk je server kunnen bouwen of starten. Dit is handig voor wanneer je bijvoorbeeld een bestandsnaam veranderd|
+
+## Tips / Debugging
+* Wanneer je meerdere errors krijgt met als laatste error: "**package.json must be actual JSON, not just JavaScript**", dan betekent dat er een fout zit in je json bestand. Zoals bijvoorbeeld het ontbreken van een komma na een script. 
