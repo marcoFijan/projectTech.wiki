@@ -13,7 +13,7 @@
 
 ## Frontend
 * [Progressive Enhancement](https://github.com/marcoFijan/projectTech/wiki/Desk-Research:-Progressive-Enhancement)
-* _placeholder_
+* [Opdrachten Week 2](https://github.com/marcoFijan/projectTech/wiki/Homework-Week2)
 
 ## Backend
 * _placeholder_
