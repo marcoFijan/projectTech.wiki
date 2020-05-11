@@ -12,7 +12,7 @@
 * [Job Stories & Wireflows](https://github.com/marcoFijan/projectTech/wiki/Job-stories-&-wireframes)
 
 ## Frontend
-* _placeholder_
+* [DR: Progressive Enhancement](https://github.com/marcoFijan/projectTech/wiki/Desk-Research:-Progressive-Enhancement)
 * _placeholder_
 
 ## Backend
