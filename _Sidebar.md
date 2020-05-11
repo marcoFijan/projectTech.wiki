@@ -1,6 +1,6 @@
 ## General
 * [Home](https://github.com/marcoFijan/projectTech/wiki)
-* [Cheatsheets (Git en Node.js)](https://github.com/marcoFijan/projectTech/wiki/Cheatsheet-(Git-&-Node))
+* [Cheatsheets (Git, Node & Express)](https://github.com/marcoFijan/projectTech/wiki/Cheatsheet-(Git-&-Node))
 * [Javascript Bootcamp](https://github.com/marcoFijan/JSBootcamp)
 
 ## Project Tech
