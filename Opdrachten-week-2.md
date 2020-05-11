@@ -1,4 +1,4 @@
-# Assignments Week2
+# Opdrachten Week 2
 
 ## Samenvattingen
 ### Javascript and the Browser
