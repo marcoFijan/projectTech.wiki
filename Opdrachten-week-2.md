@@ -21,7 +21,74 @@ Omdat niet iedereen te vertrouwen is op het web, is er besloten dat je met javas
 In elke HTML tag kunnen we nagaan waar deze tag voor staat. Dit heet de _Document Object Model_, of DOM in het kort.
 Data sctructuur noemen we een 'tree' wanneer het een vertakkeling heeft en geen cycles en heeft daarnaast een alleenstaande root. In DOM, document,documentElement is de root. 
 
-Nodes is de route naar 
+Een 'tree' heeft verschillende nodes (bijvoorbeeld identifiers, values en application nodes). Application node kan weer kinderen hebben en dus andere nodes. Identifiers en values hebben geen kinderen en zijn dus 'leaves/bladeren'.
+Ook in de DOM geldt dit. Zo kunnen nodes kinderen hebben (document.body) of bladeren (tekst of comment nodes).
+
+Nodes hebben 'siblings' Alleen de first child geeft null bij previousSibling en last child geeft null by nextSibling.
+[![nodes.jpg](https://i.postimg.cc/66m92qJ9/nodes.jpg)](https://postimg.cc/Dm1VR2wD)
+
+Deze function geeft true terug wanneer een node een bepaalde string heeft:
+```javascript
+function talksAbout(node, string) {
+  if (node.nodeType == Node.ELEMENT_NODE) {
+    for (let i = 0; i < node.childNodes.length; i++) {
+      if (talksAbout(node.childNodes[i], string)) {
+        return true;
+      }
+    }
+    return false;
+  } else if (node.nodeType == Node.TEXT_NODE) {
+    return node.nodeValue.indexOf(string) > -1;
+  }
+}
+
+console.log(talksAbout(document.body, "book"));
+// → true
+```
+Omdat nodes geen array zijn, kunnen we er niet doorheen komen met for/of. 
+
+Wanneer we een bepaalde element willen hebben met bijvoorbeeld getElementsByTagName, kunnen we de [ ] gebruiken om aan te geven welke child we willen:
+```javascript
+let link = document.body.getElementsByTagName("a")[0];
+console.log(link.href);
+```
+Daarnaast kun je natuurlijk ook specifiek een element krijgen door getElementById/getElementByClassName te gebruiken.
+
+Om de DOM aan te passen kun je methods gebruiken als replaceChild en insertBefore:
+```javascript
+<p>One</p>
+<p>Two</p>
+<p>Three</p>
+
+<script>
+  let paragraphs = document.body.getElementsByTagName("p");
+  document.body.insertBefore(paragraphs[2], paragraphs[0]);
+// will give: Three/One/Two
+</script>
+```
+
+Als je een alt attribute wilt veranderen van een image, moet je een nieuwe textnode aanmaken. Dit kan met createTextNode
+```javascript
+<p>The <img src="img/cat.png" alt="Cat"> in the
+  <img src="img/hat.png" alt="Hat">.</p>
+
+<p><button onclick="replaceImages()">Replace</button></p>
+
+<script>
+  function replaceImages() {
+    let images = document.body.getElementsByTagName("img");
+    for (let i = images.length - 1; i >= 0; i--) {
+      let image = images[i];
+      if (image.alt) {
+        let text = document.createTextNode(image.alt);
+        image.parentNode.replaceChild(text, image);
+      }
+    }
+  }
+</script>
+```
+
+
 
 ## Exercise
 Ik snapte hier niet precies wat ik moest doen. Ik heb hier wat gedaan wat ik denk dat goed is maar ik denk dat het fout is. Ik vond het iets te vaag uitgelegd wat nu precies de opdracht was. 
