@@ -10,6 +10,7 @@
 
 ### Templating (Week 2)
 * [Job Stories & Wireflows](https://github.com/marcoFijan/projectTech/wiki/Job-stories-&-wireframes)
+* [Link naar mijn static Webiste](https://marcofijan.github.io/projectTech/)
 
 ## Frontend
 * [Progressive Enhancement](https://github.com/marcoFijan/projectTech/wiki/Desk-Research:-Progressive-Enhancement)
