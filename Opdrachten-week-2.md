@@ -87,8 +87,22 @@ Als je een alt attribute wilt veranderen van een image, moet je een nieuwe textn
   }
 </script>
 ```
+Met data-atributen kun je een element oproepen in Javascript:
+```javascript
+<p data-classified>
+```
 
+Daarnaast kun je een waarde meegeven:
+```javascript
+<p data-classified="secret"
+```
 
+In javascript kun je de code dan oproepen door:
+```javascript
+if(para.getAtribute("data-classified") == "secret"{
+ // verwijder html element uit de DOM
+ para.remove()
+```
 
 ## Exercise
 Ik snapte hier niet precies wat ik moest doen. Ik heb hier wat gedaan wat ik denk dat goed is maar ik denk dat het fout is. Ik vond het iets te vaag uitgelegd wat nu precies de opdracht was. 
