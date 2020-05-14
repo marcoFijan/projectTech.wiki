@@ -104,6 +104,23 @@ if(para.getAtribute("data-classified") == "secret"{
  para.remove()
 ```
 
+Voor querySelector moet je voor data-atributen [ ] gebruiken:
+```javascript
+let para = document.querySelector('[data-paragraph]')
+```
+
+Met dataset krijg je niet alleen de key, maar ook de andere 'waarden'
+```javascript
+for (let para of Array.from(paras)){
+ console.log(para.dataset);
+}
+// geeft array van alle values van de array
+// DOMStringMap(classified: "value")
+```
+
+***
+
+
 ## Exercise
 Ik snapte hier niet precies wat ik moest doen. Ik heb hier wat gedaan wat ik denk dat goed is maar ik denk dat het fout is. Ik vond het iets te vaag uitgelegd wat nu precies de opdracht was. 
 ```javascript
