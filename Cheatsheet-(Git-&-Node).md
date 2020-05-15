@@ -80,3 +80,5 @@ function onrequest(req, res){
   res.end("Hello World!\n")
 }
 ```
+
+**Middleware**= Stukjes code die gedraaid moeten worden voordat je iets aan de route gaat aanpassen. (zoals de express methods use en set)
