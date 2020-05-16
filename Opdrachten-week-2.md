@@ -2,6 +2,8 @@
 
 ## Samenvattingen
 ### Javascript and the Browser
+[![img2-thejournal-ie.gif](https://i.postimg.cc/qvMpLyjs/img2-thejournal-ie.gif)](https://postimg.cc/jLmVqwV2)
+
 Een _Network protocol_ beschrijft een stijl of communicatie over een netwerk. Er zijn protocolen voor het versturen van email, ontvangen van email, delen van bestanden etc. 
 Een _Hypertext Transfer Protocol (HTTP)_ is een protocol voor het ophalen van resources. Voor het ophalen beschijf je de naam van de resource en de versie van de protocol die hij probeert op te halen:
 ```javascript 
