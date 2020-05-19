@@ -133,16 +133,22 @@ Ik snapte hier niet precies wat ik moest doen. Ik heb hier wat gedaan wat ik den
 <script>
   function byTagName(node, tagName) {
     // Your code here.
-    var desArray = desArray + node.getElementByTagName(tagName);.toLowerCase;
-    return desArray;
+    let nodesArray = [];
+    let currentTagName = node.nodeName;
+    let children = node.childNodes;
+    
+    if (currentTagName.lowercase() === tagName){
+      nodesArray.push(node); // Now the user can use the nodes. It is usefull data in the array
+  	}
+    
+    if (children){
+      for(let i = 0; i < children.length; i++){
+        let childNode = children[i];
+        
+        byTagName(childNode, tagName);
+      }
+    }
   }
-
-  console.log(byTagName(document.body, "h1").length);
-  // → 1
-  console.log(byTagName(document.body, "span").length);
-  // → 3
-  let para = document.querySelector("p");
-  console.log(byTagName(para, "span").length);
-  // → 2
+  byTagName(document.body, "p");
 </script>
 ```
