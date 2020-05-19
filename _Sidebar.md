@@ -12,9 +12,13 @@
 * [Job Stories & Wireflows](https://github.com/marcoFijan/projectTech/wiki/Job-stories-&-wireframes)
 * [Link naar mijn static Webiste](https://marcofijan.github.io/projectTech/)
 
+### Templating (Week 3)
+* [ejs toegevoegd en variable opgehaald](https://github.com/marcoFijan/projectWeb)
+
 ## Frontend
 * [Progressive Enhancement](https://github.com/marcoFijan/projectTech/wiki/Desk-Research:-Progressive-Enhancement)
 * [Opdrachten Week 2](https://github.com/marcoFijan/projectTech/wiki/Opdrachten-week-2)
+* [Opdrachten Week 3](https://github.com/marcoFijan/projectTech/wiki/Week-3---Summary-Chapter-15&18)
 
 ## Backend
 * _placeholder_
