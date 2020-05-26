@@ -19,6 +19,7 @@
 * [Progressive Enhancement](https://github.com/marcoFijan/projectTech/wiki/Desk-Research:-Progressive-Enhancement)
 * [Opdrachten Week 2](https://github.com/marcoFijan/projectTech/wiki/Opdrachten-week-2)
 * [Opdrachten Week 3](https://github.com/marcoFijan/projectTech/wiki/Week-3---Summary-Chapter-15&18)
+* [Opdrachten Week 4](https://github.com/marcoFijan/projectTech/wiki/Opdrachten-week-3)
 
 ## Backend
 * _placeholder_
