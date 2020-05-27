@@ -15,7 +15,7 @@
 ### Templating (Week 3)
 * [ejs toegevoegd en variable opgehaald](https://github.com/marcoFijan/projectWeb)
 
-### Requirements & finishing static
+### Requirements & Static website (Week 4)
 * [Requirementlist](https://github.com/marcoFijan/projectTech/wiki/Requirementlist-Job-Story)
 
 ## Frontend
