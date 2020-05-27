@@ -3,7 +3,7 @@
 Hieronder vindt u verschillende job stories waarvan ik er 1 wil uitwerken:
 1. Wanneer ik een account wil maken, wil ik dit gelijk, snel en makkelijk doen zodat ik snel kan beginnen met het zoeken naar een partner (Registreren)
 2. Wanneer ik opzoek ben naar mensen met dezelfde hobby, wil ik dit overzichtelijk zien op de homepage, zodat ik gelijk een overview heb van de verschillende mogelijke partners. (Afbeelding Startscherm na inloggen)
-3. Wanneer ik op een profiel klik, wil ik gelijk de eigenschappen van die persoon zien, zodat ik meteen kan zien of ik de persoon leuk vind. (Chatten met nieuw persoon) **Deze ga ik uitwerken**
+3. Wanneer ik op een profiel klik, wil ik gelijk de eigenschappen van die persoon zien, zodat ik meteen kan zien of ik de persoon leuk vind. **Deze ga ik uitwerken**
 4. Wanneer ik een profiel opzoek, wil ik gelijk de optie hebben om te chatten met deze persoon, zodat ik gelijk contact kan nemen met die gebruiker.
 
 ***
