@@ -91,7 +91,9 @@ Simpelgezegd zijn higher order functions, functions die in een andere function z
 Deze functions kunnen hier volledig in zitten. Zoals
 ```javascript
 function greaterThan(n) {
-  return m => m > n;
+  function lesserThan(m){
+    return m => m > n;
+  }
 }
 let greaterThan10 = greaterThan(10);
 console.log(greaterThan10(11));
@@ -112,7 +114,8 @@ noisy(Math.min)(3, 2, 1);
 // → calling with [3, 2, 1]
 // → called with [3, 2, 1] , returned 1
 ```
-[Bron Higher order Functions](https://eloquentjavascript.net/05_higher_order.html)
+[Bron: Higher order Functions](https://eloquentjavascript.net/05_higher_order.html)
+[Bron: Higher-order functions + filter](https://www.youtube.com/watch?v=BMUiFMZr7vk)
 
 # Loopings
 De for loop ken ik al een tijdje sinds Java. Maar er zijn nu ook andere manieren om te loopen. 
@@ -156,5 +159,40 @@ do {
 }
 while (condition);
 ```
+
+## Higher Order Functions Loopings
+Voor objects hebben we ook speciale higher order functions loopings.
+Namelijk map, filter en reduce
+Bij **map** loop je over alle items en creeër je gelijk een array met 1 eigenschap van het object. Zo kunnen alle children van de object de eigenschap name. Je kunt dan met map makkelijk een nieuwe array maken waarbij je in de function in de map aangeeft dat je alleen de name-eigenschap meeneemt.
+```javascript
+//ES5
+let dogs = animals.filter(function(animal){ //call the map and create a function inside map
+  return animal.species // specify which property-type should be added to the new array
+})
+
+//ES6
+let dogs = animals.filter(animal => animal.species)
+```
+
+
+Bij **filter** kun je over de array loopen waarbij je gelijk een nieuwe array kan maken. Met de nieuwe array kun je dan aan de hand van filter gelijk aangeven welke eigenschappen wel of niet toegevoegd moeten worden aan de nieuwe array. Dit kan dus, met arrow functions, op 1 rij.
+```javascript
+//ES5
+let dogs = animals.filter(function(animal){ //call the filter and create a function inside filter
+  return animal.species === 'dog' // specify which properties should be added to the new array
+})
+
+//ES6
+let dogs = animals.filter(animal => animal.species === 'dog')
+```
+
+Bij **reduce** tja... die snap ik niet echt
+```javascript
+let array = animals.reduce(())
+```
+
+
 [Bron1: for](https://hacks.mozilla.org/2015/04/es6-in-depth-iterators-and-the-for-of-loop/)
 [Bron2: while](https://www.w3schools.com/js/js_loop_while.asp)
+[Bron3: map](https://www.w3schools.com/jsref/jsref_map.asp)
+[Bron4: Higher-order functions + filter](https://www.youtube.com/watch?v=BMUiFMZr7vk)
