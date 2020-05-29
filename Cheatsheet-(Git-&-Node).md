@@ -36,6 +36,8 @@ Hier vindt u alle Git commands die ik tegen ben gekomen tijdens mijn onderzoek
 |Git log –follow [file]		|Laat versiegeschiedenis zien van 1 file met de hernoemingen|
 |Git fetch _repo-name_| Haal bestanden op van de server|
 |Git push -u _repo-name_ master| upload bestanden naar de repo server|
+|||
+|Git merge --no-ff|Merge je bestanden met de master brand en sla duidelijk op waar je code vandaan komt. (hierdoor is op te zoeken wie welke code heeft gemerged met de master)|
 
 ***
 
