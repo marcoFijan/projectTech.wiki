@@ -17,6 +17,7 @@
 
 ### Requirements & Static website (Week 4)
 * [Requirementlist](https://github.com/marcoFijan/projectTech/wiki/Requirementlist-Job-Story)
+* [Link naar mijn static Webiste](https://marcofijan.github.io/projectTech/)
 
 ### Onderzoek (Week 5)
 * [Codestyle Onderzoek](https://github.com/marcoFijan/projectTech/wiki/Onderzoek-Codestyle:-linting,-template,-packages-en-overig)
