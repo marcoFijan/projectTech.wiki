@@ -18,6 +18,9 @@
 ### Requirements & Static website (Week 4)
 * [Requirementlist](https://github.com/marcoFijan/projectTech/wiki/Requirementlist-Job-Story)
 
+### Onderzoek (Week 5)
+* [Codestyle Onderzoek](https://github.com/marcoFijan/projectTech/wiki/Onderzoek-Codestyle:-linting,-template,-packages-en-overig)
+
 ## Frontend
 * [Progressive Enhancement](https://github.com/marcoFijan/projectTech/wiki/Desk-Research:-Progressive-Enhancement)
 * [Opdrachten Week 2](https://github.com/marcoFijan/projectTech/wiki/Opdrachten-week-2)
