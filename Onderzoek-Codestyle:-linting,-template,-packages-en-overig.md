@@ -21,6 +21,8 @@ Linters en de editorconfig werken hand in hand met elkaar. Met editorconfig kun 
 Uit verschillende bronnen kreeg ik te horen dat prettier beter en veiligere manier is om je code netter te formatten en de regels van ESLint te forceren. Ik heb de Prettier package geprobeerd, maar dit verliep niet soepel in combinatie met Atom. Ik heb er dus ook voor gekozen om ESLint en Editorconfig te gebruiken om regels te zetten. En de atom-package prettier te gebruiken om de rules te formatteren in mijn editor. 
 Ik heb Prettier uiteindelijk dus niet meer als dependecy in mijn express-server. 
 
+***
+
 # Editors
 Er zijn veel verschillende Editors te gebruiken. Ik gebruik nu al minstens een jaar Atom
 
@@ -31,6 +33,8 @@ Atom is een hele basic editor. Het voordeel van Atom is dat hij veel support hee
 Een andere populaire editor is VS Code. Eigenlijk zie je bij professionele webdevelopers altijd alleen maar Atom of VS Code. VS Code heeft het voordeel dat hij uit zichzelf al erg uitgebreidt is. Maar, je hebt ook een stuk minder community mods/packages die je kunt installeren. 
 
 Samengevat hebben beide code-editors de mogelijkheden om extra's te installeren. De ene (Atom) editor heeft weinig features uit zichzelf maar kan dit compenseren met de ontelbare packages. De ander (VS Code) heeft meer features uit zichzelf maar heeft minder instelbare packages. Wel heeft VS Code meer theme opties voor zowel de syntax als de UI. 
+
+***
 
 # Atom packages
 Er zijn verschillende packages voor Atom. Hier zet ik de packages die ik handigst of belangrijkst vind. De allerbelangrijkste voor mij is Emmet:
@@ -55,6 +59,8 @@ VS Code heeft standaard een handige minimap waardoor je een klein overzicht hebt
 
 ## W3C-validator
 De W3C-validator geeft standaard na elke save een veld onder aan je code met mogelijke errors. Hoewel ik dit erg handig vond voor veelgemaakte fouten. Is het de laatste tijd niet erg betrouwbaar meer geworden voor mij. Root variablen in CSS worden niet ondersteund. Dus elke keer als die variablen wordt geroepen, krijg ik een error. Daarnaast zijn mijn HTML bestanden ook niet meer te controleren door het gebruik van templating. Momenteel heb ik deze validator dus ook uitstaan. 
+
+***
 
 # Template Engines
 Voordat ik begon met Template Engines had ik al erg veel HTML en CSS geschreven. Om het makkelijk te houden, koos ik al snel voor EJS. Met EJS is het overzichtelijker, voor iemand die bekend is met HTML, om variablen mee te nemen. Ik koos daarom al snel voor EJS. Ik heb daarnaast uiteraat ook de andere Template Engines onderzocht. 
@@ -89,6 +95,8 @@ Hierdoor koos ik EJS boven handlebars
 
 ## Nunjucks
 Nunjucks is nog een voorbeeld. Nunjucks gebruikt {%..%} om data op te halen. Ook hier wordt weer gebruik gemaakt van de curly brackets { }. Maar dit keer zorgt de % wel voor een betere leesbaarheid naar mijn mening. Toch had ik me hiervoor al eerst goed ingelezen op EJS en persoonlijk vind ik het gebruik van < > in HTML fijner en logischer. Ik koos daarom opnieuw voor EJS. 
+
+***
 
 # Bronnen
 * Code Realm. (2018). Build a Modern JS Project - #3 ESLint, Prettier & EditorConfig [Videobestand]. YouTube. Geraadpleegd van https://www.youtube.com/watch?v=O4ZIJgOWj_A&t=403s 
