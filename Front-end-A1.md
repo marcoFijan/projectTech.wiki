@@ -1,4 +1,4 @@
-# Progressive Enhancemnt
+# Progressive Enhancement
 ## Wat is Progressive Enhancement?
 Simpelgezegd zorgt Progressive Enhancement ervoor dat de website op elke browser een goede User Experience kan geven. Daarnaast zorgt Progressive Enhancement voor meer stabiliteit. 
 
