@@ -478,6 +478,8 @@ But in this case the code you see above is already being handled by autofocus by
 
 For the source: https://eloquentjavascript.net/18_http.html#forms
 
+***
+
 _Note to self: Leer meer over ES6 functions_:
 # ES6 Functions
 ES6 heeft veel nieuwe manieren om functions te decladeren:
@@ -594,8 +596,12 @@ noisy(Math.min)(3, 2, 1);
 // → calling with [3, 2, 1]
 // → called with [3, 2, 1] , returned 1
 ```
-[Bron: Higher order Functions](https://eloquentjavascript.net/05_higher_order.html)
-[Bron: Higher-order functions + filter](https://www.youtube.com/watch?v=BMUiFMZr7vk)
+
+## Bronnen
+* Fun Fun Function. (2015, 21 juni). Higher-order functions - Part 1 of Functional Programming in JavaScript. Geraadpleegd op 1 juni 2020, van https://www.youtube.com/watch?v=BMUiFMZr7vk
+* Higher-Order Functions :: Eloquent JavaScript. (z.d.). Geraadpleegd op 1 juni 2020, van https://eloquentjavascript.net/05_higher_order.html
+
+***
 
 # Loopings
 De for loop ken ik al een tijdje sinds Java. Maar er zijn nu ook andere manieren om te loopen. 
