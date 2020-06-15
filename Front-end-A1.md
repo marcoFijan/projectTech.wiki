@@ -28,10 +28,9 @@ Graceful Degration is eigenlijk omgekeerd. Hier bouw je eerst een mooi werkende 
 
 ***
 
-# Opdrachten Week 2
+# Samenvattingen 
 
-## Samenvattingen
-### Javascript and the Browser
+## Chapter 13: Javascript and the Browser
 [![img2-thejournal-ie.gif](https://i.postimg.cc/qvMpLyjs/img2-thejournal-ie.gif)](https://postimg.cc/jLmVqwV2)
 
 Een _Network protocol_ beschrijft een stijl of communicatie over een netwerk. Er zijn protocolen voor het versturen van email, ontvangen van email, delen van bestanden etc. 
@@ -49,7 +48,7 @@ Met een domain name kun je makkelijk in normale taal IP-adress van computers opz
 
 Omdat niet iedereen te vertrouwen is op het web, is er besloten dat je met javascript gelimiteerd wordt met wat je op de computer kan doen. Zo kun je bijvoorbeeld niet iemands bestanden inzien vanaf een andere computer met javascript. Het isoleren van een programming environment heet _sandboxing_
 
-## The Document Object Model
+## Chapter 14: The Document Object Model
 In elke HTML tag kunnen we nagaan waar deze tag voor staat. Dit heet de _Document Object Model_, of DOM in het kort.
 Data sctructuur noemen we een 'tree' wanneer het een vertakkeling heeft en geen cycles en heeft daarnaast een alleenstaande root. In DOM, document,documentElement is de root. 
 
@@ -150,7 +149,7 @@ for (let para of Array.from(paras)){
 // DOMStringMap(classified: "value")
 ```
 
-## Exercise
+## Exercise: TagName
 ```javascript
 <h1>Heading with a <span>span</span> element.</h1>
 <p>A paragraph with <span>one</span>, <span>two</span>
@@ -179,13 +178,7 @@ for (let para of Array.from(paras)){
 </script>
 ```
 
-***
-
-# Opdrachten Week 3
-
-## Samenvattingen
-
-### Chapter 15: Handling Events
+## Chapter 15: Handling Events
 _Polling_ is an approach where the computer needs to look at the queue very often to react to input. Because of this, software can feel unresponsive. 
 _Handlers_ are a better way for specific events. For example:
 ```javascript
@@ -369,8 +362,6 @@ let clock = setInterval(() => {
   }
 }, 200);
 ```
-
-***
 
 ## Chapter 18: HTTP and Forms
 
