@@ -58,6 +58,7 @@ In de HTML worden eerst de numerieke input velden geladen met de type _'number'_
 <input type="number" name="age" id="age" required />
 <p id="ageValue"></p>
 ```
+#### Website
 [![afbeelding.png](https://i.postimg.cc/T1vsqLH6/afbeelding.png)](https://postimg.cc/phkkPTHG)
 
 ### Met Javascript
@@ -81,6 +82,7 @@ slider.oninput = () => {
   ageValue.innerHTML = 'Leeftijd: ' + slider.value;
 }
 ```
+#### Website
 [![afbeelding.png](https://i.postimg.cc/9MD4tzwJ/afbeelding.png)](https://postimg.cc/fthTMzK9)
 
 ***
@@ -95,5 +97,4 @@ window.addEventListener('scroll', () => {
   console.log('setting false');
   document.querySelector('#asideButton').checked = false;
 })
-
 ```
