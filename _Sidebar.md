@@ -23,5 +23,5 @@
 * [Codestyle Onderzoek](https://github.com/marcoFijan/projectTech/wiki/Onderzoek-Codestyle:-linting,-template,-packages-en-overig)
 
 ## Frontend
-* [PE on my app](https://github.com/marcoFijan/projectTech/wiki/Desk-Research:-Progressive-Enhancement)
+* [PE on my app](https://github.com/marcoFijan/projectTech/wiki/My-Progressive-Enhanced-Features)
 * [front-end-a1](https://github.com/marcoFijan/projectTech/wiki/Front-end-A1)
