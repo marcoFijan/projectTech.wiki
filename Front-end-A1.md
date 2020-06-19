@@ -26,6 +26,10 @@ Graceful Degration is eigenlijk omgekeerd. Hier bouw je eerst een mooi werkende 
 * Mozilla. (2019, April 8). Progressive Enhancement. Retrieved May 11, 2020, from https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
 * Tipping Point Media Studios, & Maguina, S. (2016, February 26). Progressive Enhancement v.s. Graceful Degradation. Retrieved May 11, 2020, from https://www.youtube.com/watch?v=zhAn2fl0_A8
 
+## Mijn Progressive Enhanced App
+Op deze link kunt u mijn Progressive Enhanced Features op een rij bekijken.
+(PE Features)[https://github.com/marcoFijan/projectTech/wiki/My-Progressive-Enhanced-Features]
+
 ***
 
 # Concepts
