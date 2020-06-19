@@ -18,6 +18,8 @@ h1 {
 }
 ```
 
+***
+
 ## Grid
 Daarnaast maak ik zo veel mogelijk gebruik van Grid. Grid werkt, helemaal in combinatie met minmax, erg fijn om responsive meerdere items te tonen. Helaas gooien ook hier oudere browsers, zoals Internet Explorer, roet in het eten. Daarom heb ik zoveel mogelijk geprobeerd om eerst met flexbox een zo mooi mogelijke grid te creeëren. Vervolgens overschrijf ik die display:flex weer door display:grid om zo een betere gebruikerservaring te creeëren. 
 ```
@@ -80,6 +82,8 @@ slider.oninput = () => {
 }
 ```
 [![afbeelding.png](https://i.postimg.cc/9MD4tzwJ/afbeelding.png)](https://postimg.cc/fthTMzK9)
+
+***
 
 ## Bye Bye Sidebar
 Wanneer er op een mobiel de website wordt geopend, klapt de sidebar in. Linksonderin heb je dan een kleine 'bladwijzer' waar je dan op kan klikken om deze sidebar uit te vouwen. 
