@@ -28,7 +28,7 @@ Graceful Degration is eigenlijk omgekeerd. Hier bouw je eerst een mooi werkende 
 
 ## Mijn Progressive Enhanced App
 Op deze link kunt u mijn Progressive Enhanced Features op een rij bekijken.
-(PE Features)[https://github.com/marcoFijan/projectTech/wiki/My-Progressive-Enhanced-Features]
+[PE Features](https://github.com/marcoFijan/projectTech/wiki/My-Progressive-Enhanced-Features)
 
 ***
 
